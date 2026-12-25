@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Frontend Blade Guide for Project Clones
 
 This guide is for Claude instances working on brand-skin clones of this project.
